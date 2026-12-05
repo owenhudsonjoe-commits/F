@@ -1,0 +1,6 @@
+{
+  "name": "Nexora Affiliation System",
+  "description": "High-tech affiliate network command dashboard for Ayesha Khan featuring real-time commission tracking, current month performance analytics, eSports.web development affiliation links, and a 4-hour unaffiliation verification timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
